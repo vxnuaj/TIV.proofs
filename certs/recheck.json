@@ -1,0 +1,1172 @@
+[
+ {
+  "file": "proofs/certs/canon_assume_chain_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 14.3
+ },
+ {
+  "file": "proofs/certs/canon_assume_chain_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 14.3
+ },
+ {
+  "file": "proofs/certs/canon_assume_chain_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 13.3
+ },
+ {
+  "file": "proofs/certs/canon_if_bool_yield_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 39.8
+ },
+ {
+  "file": "proofs/certs/canon_if_bool_yield_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 39.8
+ },
+ {
+  "file": "proofs/certs/canon_if_bool_yield_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 39.8
+ },
+ {
+  "file": "proofs/certs/canon_if_merge_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 19.4
+ },
+ {
+  "file": "proofs/certs/canon_if_merge_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 19.4
+ },
+ {
+  "file": "proofs/certs/canon_if_merge_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 19.4
+ },
+ {
+  "file": "proofs/certs/canon_if_merge_tokens_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 24.5
+ },
+ {
+  "file": "proofs/certs/canon_if_merge_tokens_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 24.5
+ },
+ {
+  "file": "proofs/certs/canon_if_merge_tokens_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 23.5
+ },
+ {
+  "file": "proofs/certs/canon_if_nested_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 23.4
+ },
+ {
+  "file": "proofs/certs/canon_if_nested_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 23.5
+ },
+ {
+  "file": "proofs/certs/canon_if_nested_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 23.5
+ },
+ {
+  "file": "proofs/certs/canon_if_return_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 9.2
+ },
+ {
+  "file": "proofs/certs/canon_if_return_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 9.2
+ },
+ {
+  "file": "proofs/certs/canon_if_return_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 10.2
+ },
+ {
+  "file": "proofs/certs/canon_if_static_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 13.3
+ },
+ {
+  "file": "proofs/certs/canon_if_static_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 12.2
+ },
+ {
+  "file": "proofs/certs/canon_if_static_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 12.3
+ },
+ {
+  "file": "proofs/certs/canon_if_to_select_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 9.2
+ },
+ {
+  "file": "proofs/certs/canon_if_to_select_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 9.2
+ },
+ {
+  "file": "proofs/certs/canon_if_to_select_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 9.2
+ },
+ {
+  "file": "proofs/certs/canon_select_exti_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 56.2
+ },
+ {
+  "file": "proofs/certs/canon_select_exti_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 56.1
+ },
+ {
+  "file": "proofs/certs/canon_select_exti_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 56.2
+ },
+ {
+  "file": "proofs/certs/canon_select_same_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 52.0
+ },
+ {
+  "file": "proofs/certs/canon_select_same_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 52.0
+ },
+ {
+  "file": "proofs/certs/canon_select_same_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 52.0
+ },
+ {
+  "file": "proofs/certs/cse_block_id_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 14.3
+ },
+ {
+  "file": "proofs/certs/cse_block_id_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 14.3
+ },
+ {
+  "file": "proofs/certs/cse_block_id_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 15.3
+ },
+ {
+  "file": "proofs/certs/cse_index_math_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 15.3
+ },
+ {
+  "file": "proofs/certs/cse_index_math_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 15.3
+ },
+ {
+  "file": "proofs/certs/cse_index_math_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 15.3
+ },
+ {
+  "file": "proofs/certs/cse_ptr_offsets_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 27.5
+ },
+ {
+  "file": "proofs/certs/cse_ptr_offsets_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 27.5
+ },
+ {
+  "file": "proofs/certs/cse_ptr_offsets_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 27.6
+ },
+ {
+  "file": "proofs/certs/cse_tokens_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 17.4
+ },
+ {
+  "file": "proofs/certs/cse_tokens_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 17.3
+ },
+ {
+  "file": "proofs/certs/cse_tokens_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 17.4
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_0_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_0_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_10_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_10_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_10_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_11_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 7.2
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_11_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 7.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_11_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 7.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_1_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 3.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_1_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 3.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_1_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 3.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_2_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 7.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_2_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 8.2
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_2_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 8.2
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_3_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_3_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_3_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_4_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 13.3
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_4_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 13.3
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_4_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 13.3
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_5_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 3.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_5_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 3.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_5_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 3.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_6_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 5.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_6_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 5.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_6_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 5.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_7_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 7.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_7_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 8.2
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_7_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 8.2
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_8_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 7.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_8_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 7.1
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_8_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 8.2
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_9_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 7.2
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_9_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 7.2
+ },
+ {
+  "file": "proofs/certs/cutile_AttentionFMHA_9_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 7.2
+ },
+ {
+  "file": "proofs/certs/cutile_BatchMatMul_0_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 9.2
+ },
+ {
+  "file": "proofs/certs/cutile_BatchMatMul_0_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 9.2
+ },
+ {
+  "file": "proofs/certs/cutile_BatchMatMul_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 9.2
+ },
+ {
+  "file": "proofs/certs/cutile_FFT_0_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 2.0
+ },
+ {
+  "file": "proofs/certs/cutile_FFT_0_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 2.0
+ },
+ {
+  "file": "proofs/certs/cutile_FFT_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 2.1
+ },
+ {
+  "file": "proofs/certs/cutile_LayerNorm_0_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 3.1
+ },
+ {
+  "file": "proofs/certs/cutile_LayerNorm_0_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 3.1
+ },
+ {
+  "file": "proofs/certs/cutile_LayerNorm_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 3.1
+ },
+ {
+  "file": "proofs/certs/cutile_LayerNorm_2_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 2.1
+ },
+ {
+  "file": "proofs/certs/cutile_LayerNorm_2_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 2.1
+ },
+ {
+  "file": "proofs/certs/cutile_LayerNorm_2_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 2.1
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_0_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_0_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_1_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 5.1
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_1_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 5.1
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_1_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 5.1
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_2_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_2_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_2_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_3_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_3_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_MatMul_3_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_MoE_0_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_MoE_0_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_MoE_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_MoE_1_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_MoE_1_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_MoE_1_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 4.1
+ },
+ {
+  "file": "proofs/certs/cutile_MoE_2_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_MoE_2_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_MoE_2_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_Transpose_0_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_Transpose_0_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_Transpose_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_Transpose_1_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_Transpose_1_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_Transpose_1_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_Transpose_2_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_Transpose_2_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_Transpose_2_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_0_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_0_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 16.3
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_1_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_1_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_1_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_2_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_2_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_2_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 24.4
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_3_O1.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_3_O2.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/cutile_VectorAddition_3_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/family1_signed_max_dynamic_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 16.3
+ },
+ {
+  "file": "proofs/certs/family1_signed_max_dynamic_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 16.3
+ },
+ {
+  "file": "proofs/certs/family2_unsigned_dynamic_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 16.3
+ },
+ {
+  "file": "proofs/certs/family2_unsigned_dynamic_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 17.3
+ },
+ {
+  "file": "proofs/certs/licm_block_offset_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 67.1
+ },
+ {
+  "file": "proofs/certs/licm_block_offset_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 79.4
+ },
+ {
+  "file": "proofs/certs/licm_block_offset_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 78.5
+ },
+ {
+  "file": "proofs/certs/licm_divi_const_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 30.6
+ },
+ {
+  "file": "proofs/certs/licm_divi_const_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 48.0
+ },
+ {
+  "file": "proofs/certs/licm_divi_const_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 46.9
+ },
+ {
+  "file": "proofs/certs/licm_from_if_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 15.3
+ },
+ {
+  "file": "proofs/certs/licm_from_if_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 21.4
+ },
+ {
+  "file": "proofs/certs/licm_from_if_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 21.4
+ },
+ {
+  "file": "proofs/certs/licm_invariant_math_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 41.8
+ },
+ {
+  "file": "proofs/certs/licm_invariant_math_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 44.9
+ },
+ {
+  "file": "proofs/certs/licm_invariant_math_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 44.9
+ },
+ {
+  "file": "proofs/certs/licm_nsw_speculated_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 36.7
+ },
+ {
+  "file": "proofs/certs/licm_nsw_speculated_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 44.9
+ },
+ {
+  "file": "proofs/certs/licm_nsw_speculated_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 44.9
+ },
+ {
+  "file": "proofs/certs/licm_views_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 175.4
+ },
+ {
+  "file": "proofs/certs/licm_views_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 257.0
+ },
+ {
+  "file": "proofs/certs/licm_views_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 256.7
+ },
+ {
+  "file": "proofs/certs/mask_load_padding_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 34.7
+ },
+ {
+  "file": "proofs/certs/mask_load_padding_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 35.6
+ },
+ {
+  "file": "proofs/certs/mask_load_padding_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 34.6
+ },
+ {
+  "file": "proofs/certs/mask_store_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 26.5
+ },
+ {
+  "file": "proofs/certs/mask_store_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 26.5
+ },
+ {
+  "file": "proofs/certs/mask_store_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 26.5
+ },
+ {
+  "file": "proofs/certs/mixed_matmul_like_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 190.1
+ },
+ {
+  "file": "proofs/certs/mixed_matmul_like_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 191.0
+ },
+ {
+  "file": "proofs/certs/mixed_matmul_like_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 188.0
+ },
+ {
+  "file": "proofs/certs/multiblock_disjoint_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 31.5
+ },
+ {
+  "file": "proofs/certs/multiblock_disjoint_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 31.5
+ },
+ {
+  "file": "proofs/certs/multiblock_disjoint_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 31.5
+ },
+ {
+  "file": "proofs/certs/refute_family1_signed_max_dynamic.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 45.8
+ },
+ {
+  "file": "proofs/certs/refute_family2_unsigned_dynamic.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 60.0
+ },
+ {
+  "file": "proofs/certs/refute_licm_nsw_speculated_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 22.4
+ },
+ {
+  "file": "proofs/certs/refute_licm_nsw_speculated_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 22.4
+ },
+ {
+  "file": "proofs/certs/spec_AttentionFMHA_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 863.7
+ },
+ {
+  "file": "proofs/certs/spec_LayerNorm_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 18.3
+ },
+ {
+  "file": "proofs/certs/spec_LayerNorm_2_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 2372.8
+ },
+ {
+  "file": "proofs/certs/spec_MLA_decode_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 504.9
+ },
+ {
+  "file": "proofs/certs/spec_MatMul_1_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 2.0
+ },
+ {
+  "file": "proofs/certs/spec_Transpose_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 12.2
+ },
+ {
+  "file": "proofs/certs/spec_VectorAddition_0_O3.lean",
+  "ok": true,
+  "tier": "N",
+  "seconds": 1.0
+ },
+ {
+  "file": "proofs/certs/split_ge_unit_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 67.3
+ },
+ {
+  "file": "proofs/certs/split_ge_unit_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 67.3
+ },
+ {
+  "file": "proofs/certs/split_ge_unit_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 78.5
+ },
+ {
+  "file": "proofs/certs/split_gt_step4_i64_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 60.2
+ },
+ {
+  "file": "proofs/certs/split_gt_step4_i64_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 60.1
+ },
+ {
+  "file": "proofs/certs/split_le_step3_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 56.1
+ },
+ {
+  "file": "proofs/certs/split_le_step3_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 56.1
+ },
+ {
+  "file": "proofs/certs/split_lt_unit_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 88.7
+ },
+ {
+  "file": "proofs/certs/split_lt_unit_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 88.7
+ },
+ {
+  "file": "proofs/certs/split_lt_unit_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 103.0
+ },
+ {
+  "file": "proofs/certs/split_unsigned_step2_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 99.9
+ },
+ {
+  "file": "proofs/certs/split_unsigned_step2_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 99.9
+ },
+ {
+  "file": "proofs/certs/token_chain_loop_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 48.9
+ },
+ {
+  "file": "proofs/certs/token_chain_loop_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 47.9
+ },
+ {
+  "file": "proofs/certs/token_chain_loop_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 48.9
+ },
+ {
+  "file": "proofs/certs/view_copy_tiles_O1.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 156.0
+ },
+ {
+  "file": "proofs/certs/view_copy_tiles_O2.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 157.0
+ },
+ {
+  "file": "proofs/certs/view_copy_tiles_O3.lean",
+  "ok": true,
+  "tier": "K",
+  "seconds": 156.0
+ }
+]

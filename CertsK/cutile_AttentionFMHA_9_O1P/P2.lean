@@ -1,0 +1,15 @@
+import CertsK.cutile_AttentionFMHA_9_O1P.Defs
+import TIV.TierK
+
+set_option maxHeartbeats 0
+set_option cbv.maxSteps 1000000000
+
+namespace CertsK.cutile_AttentionFMHA_9_O1P
+
+open TIV TIV.Sem TIV.Check TIV.Meta
+
+theorem h2 : symPreV Oracle.canonical { blk := 0, grid := 1 } (bindN (fun _ => default) 0 (paramVals Klit L0)) 8 (dropS 99 Klit.body) E1 S1 = some (E2, S2) := by cbv
+
+theorem k2 : decide (8 ≤ nStraight (dropS 99 Klit.body)) = true := by decide_cbv
+
+end CertsK.cutile_AttentionFMHA_9_O1P
